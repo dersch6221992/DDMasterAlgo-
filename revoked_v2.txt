@@ -1,0 +1,4 @@
+# DDX NQ Beta - revoke list for builds 2026-12-14g and later.
+# Signed: revoked_v2.txt.sig must match this file exactly. Re-sign after every edit, or the list is ignored.
+# One machine per line:  V29S:<machine ID>
+# Builds before 14g do not read this file (they read revoked.txt).
